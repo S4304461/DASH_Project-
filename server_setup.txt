@@ -1,0 +1,6 @@
+sudo apt update
+sudo apt install -y ffmpeg git curl wget apache2 iperf3
+# verify ffmpeg
+ffmpeg -version
+
+

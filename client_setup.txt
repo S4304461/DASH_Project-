@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>DASH Player Demo</title>
+</head>
+<body>
+
+<h2>DASH Streaming Test</h2>
+
+<video id="video" controls autoplay width="960"></video>
+
+<script src="https://cdn.dashjs.org/latest/dash.all.min.js"></script>
+
+<script>
+    var url = "http://192.168.56.10/dash/videoA/manifest_videoA.mpd";
+    var player = dashjs.MediaPlayer().create();
+    player.initialize(document.querySelector("#video"), url, true);
+</script>
+
+</body>
+</html>
